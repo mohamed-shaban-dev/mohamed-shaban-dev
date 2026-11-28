@@ -1,221 +1,258 @@
 # Hi there, I'm Mohamed Shaban 👋
 
-## Backend Developer | Laravel Specialist | Building Educational Platforms at Scale
+## Backend Lead & Project Manager | PHP / Laravel Specialist
 
-🔭 Currently working on **large-scale LMS platforms serving 30,000+ users**  
-🌱 Learning **React & Next.js** to expand into full-stack development  
-💼 Available for **freelance projects & remote opportunities**  
-📫 Reach me: **mohamed25369921@gmail.com**  
-📍 Based in **Cairo, Egypt** 🇪🇬 | Open to **remote work worldwide** 🌍
+Building scalable backend systems and enterprise platforms that solve real business problems.
+
+- 💼 **Current Role:** Backend Lead & Project Manager at Be Group
+- 🚀 **Experience:** 4 Years in Backend & Web Development
+- 👥 **Leadership:** Leading a team of 4 developers
+- 🎓 **Specialization:** Enterprise LMS, E-learning & E-commerce Platforms
+- 📊 **Impact:** 20+ production systems delivered
+- 📍 **Location:** Jeddah, Saudi Arabia 🇸🇦
+- 🌍 **Open to:** New opportunities across Saudi Arabia & Remote
+
+📫 **Email:** [mohamedshaban.business@gmail.com](mailto\:mohamedshaban.business@gmail.com)
+🔗 **LinkedIn:** [Mohamed Shaban](https://www.linkedin.com/in/mohamed25369921/)
+💻 **GitHub:** [mohamed-shaban-dev](https://github.com/mohamed-shaban-dev)
 
 ---
 
 ## 🚀 About Me
 
-I'm a **Backend Developer with 2+ years of experience** specializing in building robust, high-performance educational platforms. I've contributed to **6+ enterprise LMS systems** serving thousands of learners, handling everything from course management to payment integrations.
+I'm a Backend Lead and Project Manager specializing in PHP and Laravel, with experience building and maintaining enterprise-level educational platforms, training management systems, and e-commerce solutions.
 
-**What I do best:**
-- 🎓 Build scalable **Learning Management Systems (LMS)**
-- ⚡ Optimize performance for **large datasets** (30K+ users)
-- 🔐 Implement **secure authentication & payment systems**
-- 📊 Create **admin dashboards with analytics**
-- 🧹 Write **clean, maintainable code** following best practices
-- 🛠️ Design **RESTful APIs** with 99.9% uptime
+I've worked on **20+ production systems** for major Saudi institutions, including King Abdulaziz University, KFUPM, and the International Halal Center.
+
+My work goes beyond writing code. I take ownership of backend modules end-to-end, from database design and architecture to API development, performance optimization, and production delivery.
+
+Currently, I lead Be Group's core LMS platform and manage a team of 4 developers, overseeing technical planning, task allocation, code reviews, and delivery.
+
+### What I Focus On
+
+- 🎓 Building scalable Enterprise Learning Management Systems (LMS).
+- ⚡ Database design and performance optimization.
+- 🔐 Authentication, Authorization & Role-Based Access Control (RBAC).
+- 🔌 RESTful API development and third-party integrations.
+- 💳 Payment gateway integration and order management.
+- 🏗️ Clean architecture, maintainable code, and backend scalability.
+- 👥 Technical leadership, mentoring, and project delivery.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Backend
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+### Backend Development
 
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![AJAX](https://img.shields.io/badge/AJAX-0088CC?style=for-the-badge&logo=ajax&logoColor=white)
 
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+
+\
+
+
+### Frontend Development
+
+
+
+
+
+\
+
+
+### Architecture & Database
+
+- MVC Architecture
+- SOLID Principles
+- Service Layer & Domain Modeling
+- Database Design & Normalization
+- Composite Indexing & Query Optimization
+- N+1 Query Elimination
+- Authentication & RBAC
+- Queues & Scheduled Jobs
+
+### Tools & Technologies
+
+
+
+
+
+\
+
 
 ---
 
-## 💼 Professional Experience Highlights
+## 💼 Professional Experience
 
-### 🎯 **Be Group** - Backend Developer (Feb 2024 - Present)
-- Building and maintaining educational platforms (LMS) serving **thousands of users**
-- Developed Laravel APIs with **99.9% uptime**
-- Improved backend performance, reducing query response times by **25%**
-- Implemented secure **authentication, role-based access, and payment integrations**
+### 🏢 Be Group
 
-### 🎯 **Typical Design** - Backend Developer (Aug 2023 - Feb 2024)
-- Contributed to LMS serving **30,000+ active users**
-- **Significantly reduced system error rates**, enabling focus on feature development
-- Enhanced backend architecture for **scalability and maintainability**
+**Backend Lead & Project Manager** | Sep 2026 – Present
+
+- Leading a team of 4 developers responsible for the company's core LMS platform.
+- Managing technical planning, task allocation, delivery timelines, and code reviews.
+- Overseeing development across multiple enterprise client deployments.
+- Coordinating with clients and stakeholders to translate business requirements into technical solutions.
+
+**Backend Developer** | Feb 2024 – Sep 2026
+
+- Developed and maintained enterprise LMS and training platforms for Saudi institutions.
+- Worked on 2–3 client projects simultaneously.
+- Improved response times by approximately 30% on key screens through query restructuring, composite indexing, and N+1 elimination.
+- Designed database schemas for courses, enrollments, orders, and student progress tracking.
+- Reviewed pull requests and mentored junior developers.
+
+### 🏢 Digifly
+
+**Backend Developer (Part-time)** | Jan 2024 – Mar 2025
+
+- Developed RESTful APIs consumed by web and mobile applications.
+- Maintained and extended existing Laravel applications.
+- Worked with legacy codebases and improved backend functionality.
+
+### 🏢 Typical Design
+
+**Full-Stack Developer** | Aug 2023 – Feb 2024
+
+- Developed server-side features using PHP and Laravel.
+- Built responsive interfaces using Blade, HTML, CSS, and JavaScript.
+- Collaborated with designers and frontend developers to deliver client projects.
 
 ---
 
 ## 🌟 Featured Enterprise Projects
 
-### 📚 **Maharat Al-Mobdioon** - LMS for Creative Skills Center, King Abdulaziz University
-**[Live Demo](https://mharat-almobdioon.com/ar)** | 30,000+ Users
+### 🎓 Maharat Al-Mobdioon – King Abdulaziz University
 
-High-scale training platform with course enrollment, automated attendance, and certification features.
-- Built complete course management system with chapters, lessons, quizzes, and exams
-- Implemented student profile management and activity logging
-- Optimized for handling **large datasets** with excellent performance
-- Integrated secure payment gateway for course purchases
+[Live Platform](https://mharat-almobdioon.com/ar)
 
-**Tech Stack:** `Laravel` `PHP` `MySQL` `Blade` `AJAX` `jQuery` `Bootstrap`
+**Enterprise LMS | 30,000+ Active Users**
 
----
+- Developed course management modules, video lessons, quizzes, and exams.
+- Implemented student enrollment and automated attendance.
+- Integrated payment services and certificate generation.
+- Optimized database queries and indexes to support platform performance.
 
-### 📚 **Be Training Platform** - E-Learning & E-Commerce Integration
-**[Live Demo](https://betraining.com.sa/ar)**
+**Technologies:** Laravel, PHP, MySQL, Blade, AJAX, jQuery.
 
-Independent development of comprehensive e-learning system with integrated e-commerce.
-- Secure user authentication and authorization
-- Payment gateway integration (multiple providers)
-- Advanced reporting and analytics dashboard
-- Course management system with progress tracking
-- Optimized for **high traffic** with responsive performance
+### 🎓 KFUPM Institute & International Halal Center
 
-**Tech Stack:** `Laravel` `MySQL` `Blade Components` `AJAX` `jQuery` `Bootstrap`
+- Took over and enhanced existing enterprise training platforms.
+- Improved backend modules and database performance.
+- Strengthened authentication and role-based access control.
+- Maintained and extended existing Laravel codebases.
 
----
+**Technologies:** PHP, Laravel, MySQL, REST APIs.
 
-### 📚 **MDIT** - Macro Development Institute for Training
-**[Live Demo](https://mdit.edu.sa/ar)**
+### 🎓 Laam – Enterprise Learning Management System
 
-Comprehensive LMS for training and educational programs.
-- Multi-level access control and user management
-- Course tracking and certification system
-- Performance optimized for desktop and mobile
-- Admin dashboard with detailed analytics
+- Built multi-level team management with teacher, manager, and admin dashboards.
+- Implemented role and permission systems.
+- Developed authentication, enrollment, quizzes, and exams.
+- Implemented certificate generation.
 
-**Tech Stack:** `Laravel` `PHP` `MySQL` `Blade Components` `AJAX` `jQuery`
+**Technologies:** Laravel, PHP, MySQL, RBAC.
 
----
+### 🛒 Be Training – E-learning & E-commerce Platform
 
-### 📚 **Bader Tech** - Full LMS Platform
-**[Live Demo](https://badertech.com.sa/ar)**
+[Live Platform](https://betraining.com.sa/ar)
 
-Complete learning management system with main platform and official profile site.
-- Developed backend infrastructure **from scratch**
-- Ensured platform scalability for growing user base
-- Delivered seamless learning experience across devices
+- Built an integrated course store on top of an LMS platform.
+- Developed shopping cart and checkout functionality.
+- Integrated payment gateways and order management.
+- Designed the commerce database model.
+- Developed student dashboards and analytics.
 
-**Tech Stack:** `Laravel` `PHP` `MySQL` `Blade Components` `AJAX` `jQuery`
+**Technologies:** Laravel, PHP, MySQL, Blade, AJAX, jQuery.
 
----
+### Additional Projects
 
-### 📚 **Additional Enterprise Projects:**
-- **[Halal Center LMS](https://lms.begroup.com.sa/ar)** - Training system for International Halal Center
-- **[KFUPM Institute](https://maharat-kfupm.com/ar)** - LMS under King Fahd University of Petroleum and Minerals
+- [MDIT – Macro Development Institute](https://mdit.edu.sa/ar) – Training and educational platform.
+- [Bader Tech](https://badertech.com.sa/ar) – Learning management platform.
+- [International Halal Center](https://lms.begroup.com.sa/ar) – Enterprise training platform.
 
 ---
 
 ## 🏆 Key Achievements
 
-✅ Built and optimized APIs serving **30,000+ active users**  
-✅ Reduced system error rates significantly, improving platform **stability and reliability**  
-✅ Developed secure authentication and **payment modules** for e-learning platforms  
-✅ Enhanced performance of educational systems handling **high traffic and large datasets**  
-✅ Implemented complete course management systems with **exams, quizzes, and certifications**  
-✅ Created admin dashboards with **analytics and reporting features**  
-✅ Optimized database queries, reducing response times by **25%**
+- 🚀 Delivered and contributed to 20+ production systems.
+- 🎓 Worked on an enterprise LMS serving 30,000+ active users.
+- ⚡ Reduced response times by approximately 30% on key application screens.
+- 🏗️ Designed and implemented complex database structures for enterprise applications.
+- 🔐 Built authentication and permission systems for multi-level organizations.
+- 💳 Integrated payment gateways and complete order management workflows.
+- 👥 Promoted to Backend Lead & Project Manager, leading a team of 4 developers.
+
+---
+
+## 🎯 Areas of Expertise
+
+### Backend Engineering
+
+- Laravel application development.
+- RESTful API architecture.
+- Database modeling and optimization.
+- Third-party API integrations.
+- Authentication and authorization.
+- Payment and order processing.
+
+### Enterprise LMS Development
+
+- Course and content management.
+- Student enrollment and progress tracking.
+- Quizzes, exams, and certificates.
+- Attendance management.
+- Multi-level dashboards and permissions.
+- Reporting and analytics.
+
+### Technical Leadership
+
+- Project planning and task estimation.
+- Team coordination and mentoring.
+- Code reviews and technical guidance.
+- Client communication.
+- Delivery management.
 
 ---
 
 ## 📊 GitHub Stats
 
-![Mohamed's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohamed-shaban-dev&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohamed-shaban-dev&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=F85D7F)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mohamed-shaban-dev&theme=radical&hide_border=true&background=0D1117)
+
+
+
 
 ---
 
-## 💡 What I Can Do For You
+## 📚 Currently Exploring
 
-### 🎯 **Laravel Development**
-- Custom web applications from scratch
-- RESTful API development
-- Database design and optimization
-- Third-party API integrations
-
-### 🎯 **LMS & Educational Platforms**
-- Complete learning management systems
-- Course management with multimedia content
-- Quiz and exam systems
-- Student progress tracking
-- Certification generation
-
-### 🎯 **E-Commerce Features**
-- Shopping cart and checkout
-- Payment gateway integration (Stripe, PayPal, local providers)
-- Order management systems
-- Invoice generation
-
-### 🎯 **Admin Dashboards**
-- Analytics and reporting
-- User management and roles
-- Activity logging
-- Data export (Excel, PDF)
-
-### 🎯 **Performance Optimization**
-- Database query optimization
-- Large dataset handling
-- Caching strategies
-- Load time reduction
+- 🐳 Docker and containerized application development.
+- ⚡ Redis and caching strategies.
+- 🧪 Pest and automated testing.
+- ☁️ AWS S3 and CloudFront.
+- ⚛️ React and Next.js.
+- 🏗️ Advanced Laravel architecture and scalable backend systems.
 
 ---
 
 ## 📫 Let's Connect!
 
-I'm always open to discussing new projects, collaborations, or opportunities.
+I'm always interested in connecting with developers, engineering teams, and companies working on challenging software products.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed25369921/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamed25369921@gmail.com)
----
 
-## 💼 Available For:
 
-✅ **Freelance Projects** - Laravel development, APIs, LMS systems  
-✅ **Remote Full-Time Positions** - Backend Developer, Full-Stack Laravel  
-✅ **Consulting** - Technical guidance, architecture design, code review  
-✅ **Contract Work** - Short-term and long-term projects
+
+
+
+
+📍 **Jeddah, Saudi Arabia 🇸🇦**
 
 ---
 
-## 📈 Currently Learning
+\<div align="center">
 
-🔹 **React & Next.js** - Expanding into modern frontend development  
-🔹 **DevOps Practices** - CI/CD, Docker, deployment automation  
-🔹 **Advanced Laravel** - Queue systems, broadcasting, microservices
+### ⚡ Building reliable systems. Optimizing performance. Leading teams.
 
----
+**Clean Code | Scalable Architecture | Real Business Impact**
 
-### ⚡ Fun Fact
-I've optimized systems handling **30,000+ concurrent users** and reduced error rates significantly while maintaining **99.9% uptime**. I love solving complex performance challenges with elegant solutions!
 
----
 
-<div align="center">
-  
-### 💬 "Clean code, scalable architecture, and user-focused solutions"
-
-**Let's build something amazing together!**
-
-![Profile Views](https://komarev.com/ghpvc/?username=mohamed-shaban-dev&color=brightgreen&style=flat-square)
-
-</div>
+\</div>
