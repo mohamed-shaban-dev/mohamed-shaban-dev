@@ -40,24 +40,6 @@ Currently, I lead Be Group's core LMS platform and manage a team of 4 developers
 
 ---
 
-## 🛠️ Tech Stack
-
-### Backend Development
-
-
-
-\
-
-
-### Frontend Development
-
-
-
-
-
-\
-
-
 ### Architecture & Database
 
 - MVC Architecture
@@ -68,16 +50,7 @@ Currently, I lead Be Group's core LMS platform and manage a team of 4 developers
 - N+1 Query Elimination
 - Authentication & RBAC
 - Queues & Scheduled Jobs
-
-### Tools & Technologies
-
-
-
-
-
-\
-
-
+  
 ---
 
 ## 💼 Professional Experience
@@ -212,16 +185,6 @@ Currently, I lead Be Group's core LMS platform and manage a team of 4 developers
 
 ---
 
-## 📊 GitHub Stats
-
-
-
-
-
-
-
----
-
 ## 📚 Currently Exploring
 
 - 🐳 Docker and containerized application development.
@@ -241,13 +204,11 @@ I'm always interested in connecting with developers, engineering teams, and comp
 
 
 
-
-
 📍 **Jeddah, Saudi Arabia 🇸🇦**
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### ⚡ Building reliable systems. Optimizing performance. Leading teams.
 
@@ -255,4 +216,4 @@ I'm always interested in connecting with developers, engineering teams, and comp
 
 
 
-\</div>
+</div>
